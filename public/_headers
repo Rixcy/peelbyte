@@ -1,0 +1,11 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+
+/
+  Link: </laptop.webp>; rel=prefetch; as=image
+
+/stickers/*
+  Cache-Control: public, max-age=3600
+
+/laptop.webp
+  Cache-Control: public, max-age=3600
